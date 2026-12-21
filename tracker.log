@@ -27697,3 +27697,23 @@ Call log:
 [2026-12-21 07:32:26] [INFO] Using Flipkart search-navigation bypass for URL: https://dl.flipkart.com/s/X_CvXTNNNN
 [2026-12-21 07:32:36] [INFO] Found product search results. Simulating click...
 [2026-12-21 07:32:40] [INFO] Single scan run completed. Exiting.
+[2026-12-21 17:04:47] [INFO] Verifying Playwright browser installation...
+[2026-12-21 17:04:48] [INFO] Playwright browser verified successfully.
+[2026-12-21 17:04:48] [INFO] Starting Stock Tracker with 2 products.
+[2026-12-21 17:04:48] [INFO] Check interval: 60 seconds.
+[2026-12-21 17:04:50] [ERROR] Error checking Telegram bot commands: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-21 17:05:10] [WARNING] Request exception on attempt 1 for URL: https://dl.flipkart.com/s/X_CvXTNNNN: HTTPSConnectionPool(host='dl.flipkart.com', port=443): Read timed out. (read timeout=15)
+[2026-12-21 17:05:10] [INFO] Retrying in 2.41 seconds...
+[2026-12-21 17:05:28] [WARNING] Request exception on attempt 2 for URL: https://dl.flipkart.com/s/X_CvXTNNNN: HTTPSConnectionPool(host='dl.flipkart.com', port=443): Read timed out. (read timeout=15)
+[2026-12-21 17:05:28] [INFO] Retrying in 4.92 seconds...
+[2026-12-21 17:05:48] [WARNING] Request exception on attempt 3 for URL: https://dl.flipkart.com/s/X_CvXTNNNN: HTTPSConnectionPool(host='dl.flipkart.com', port=443): Read timed out. (read timeout=15)
+[2026-12-21 17:05:48] [WARNING] Requests blocked or failed. Falling back to Playwright headless browser...
+[2026-12-21 17:05:48] [INFO] Initializing Playwright fallback scraper...
+[2026-12-21 17:05:49] [INFO] Using Flipkart search-navigation bypass for URL: https://dl.flipkart.com/s/X_CvXTNNNN
+[2026-12-21 17:06:00] [INFO] Found product search results. Simulating click...
+[2026-12-21 17:06:31] [WARNING] Popup navigation failed, checking current tab: Page.wait_for_load_state: Timeout 30000ms exceeded.
+=========================== logs ===========================
+  "domcontentloaded" event fired
+  "load" event fired
+============================================================
+[2026-12-21 17:06:31] [INFO] Single scan run completed. Exiting.
