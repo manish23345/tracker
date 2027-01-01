@@ -28559,3 +28559,22 @@ Call log:
   "load" event fired
 ============================================================
 [2027-01-01 03:29:52] [INFO] Single scan run completed. Exiting.
+[2027-01-01 11:38:06] [INFO] Verifying Playwright browser installation...
+[2027-01-01 11:38:07] [INFO] Playwright browser verified successfully.
+[2027-01-01 11:38:07] [INFO] Starting Stock Tracker with 2 products.
+[2027-01-01 11:38:07] [INFO] Check interval: 60 seconds.
+[2027-01-01 11:38:28] [WARNING] Request exception on attempt 1 for URL: https://dl.flipkart.com/s/X_CvXTNNNN: HTTPSConnectionPool(host='dl.flipkart.com', port=443): Read timed out. (read timeout=15)
+[2027-01-01 11:38:28] [INFO] Retrying in 2.54 seconds...
+[2027-01-01 11:38:46] [WARNING] Request exception on attempt 2 for URL: https://dl.flipkart.com/s/X_CvXTNNNN: HTTPSConnectionPool(host='dl.flipkart.com', port=443): Read timed out. (read timeout=15)
+[2027-01-01 11:38:46] [INFO] Retrying in 4.48 seconds...
+[2027-01-01 11:39:06] [WARNING] Request exception on attempt 3 for URL: https://dl.flipkart.com/s/X_CvXTNNNN: HTTPSConnectionPool(host='dl.flipkart.com', port=443): Read timed out. (read timeout=15)
+[2027-01-01 11:39:06] [WARNING] Requests blocked or failed. Falling back to Playwright headless browser...
+[2027-01-01 11:39:06] [INFO] Initializing Playwright fallback scraper...
+[2027-01-01 11:39:07] [INFO] Using Flipkart search-navigation bypass for URL: https://dl.flipkart.com/s/X_CvXTNNNN
+[2027-01-01 11:39:16] [INFO] Found product search results. Simulating click...
+[2027-01-01 11:39:47] [WARNING] Popup navigation failed, checking current tab: Page.wait_for_load_state: Timeout 30000ms exceeded.
+=========================== logs ===========================
+  "domcontentloaded" event fired
+  "load" event fired
+============================================================
+[2027-01-01 11:39:47] [INFO] Single scan run completed. Exiting.
